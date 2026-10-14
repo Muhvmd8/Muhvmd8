@@ -1,55 +1,124 @@
-
-<img width="250" align="right" src="https://c.tenor.com/_DOBjnGspYAAAAAM/code-coding.gif">
-
-<h3 align="center">
-  Hi I'm Mohamed !
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
-</h3>
-
-<!-- Typing SVG by DenverCoder1 - https://github.com/DenverCoder1/readme-typing-svg -->
+<h1 align="center">Hi there 👋, I'm Mohamed Anwer</h1>
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Backend%20Developer;Always%20learning%20new%20technologies&font=Fira%20Code&center=true&width=440&height=45&color=f75c7e&vCenter=true&size=22"></a>
-</p> 
+  <img width="1584" height="672" alt="MyBaner" src="https://github.com/user-attachments/assets/912a89a3-f961-412d-9430-0e3dce603c04" />
+</p>
 
-- 🏢 I'm a Software Developer
-- 👨‍💻 As a CS student, I'm constantly learning and exploring new technologies to improve my skills.
-- 💬 𝑺𝒌𝒊𝒍𝒍𝒆𝒅 𝒊𝒏 <b>C++</b>, 𝑾𝒆𝒃 𝑫𝒆𝒗𝒆𝒍𝒐𝒑𝒎𝒆𝒏𝒕, 𝒂𝒏𝒅 𝑷𝒓𝒐𝒃𝒍𝒆𝒎 𝑺𝒐𝒍𝒗𝒊𝒏𝒈. 𝑷𝒓𝒐𝒇𝒊𝒄𝒊𝒆𝒏𝒕 𝒊𝒏 𝒄𝒐𝒅𝒊𝒏𝒈 𝒔𝒐𝒍𝒖𝒕𝒊𝒐𝒏𝒔 𝒐𝒓 𝒓𝒆𝒍𝒂𝒕𝒆𝒅 𝒕𝒆𝒄𝒉𝒏𝒐𝒍𝒐𝒈𝒊𝒆𝒔
+<p align="center">
+  <b>Backend .NET Developer | Graduated from Modern Academy</b><br/>
+  <a href="mailto:mohamedanwer.dev@gmail.com">📧 mohamedanwer.dev@gmail.com</a> •
+  <a href="https://www.linkedin.com/in/anwer-dev/" target="_blank">LinkedIn</a>
+</p>
 
+---
 
+### 👨‍💻 About Me
 
+- 🎓 I'm a **Computer Science Graduate** from **Modern Academy**.
+- 💻 I specialize in **.NET Backend Development**.
+- 🚀 Worked on my graduation project **Liver Guardian**, an AI-powered healthcare platform for liver cancer detection.
+- 🌱 Currently improving my knowledge of **Clean Architecture**, **Microservices**, and **Clean Code Practices**.
+- 🧠 Passionate about solving real-world problems with technology.
 
-### Connect with Me :
-[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamed-anwer-75318828b/)
+---
 
-### 🛠 &nbsp;Tech Stack
+### 💼 My Projects
 
-  **Languages & Frameworks** 
-  
-  ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-  ![C#](https://img.shields.io/badge/-C%23-239120?style=flat&logo=c-sharp&logoColor=white)
-  ![.NET Core](https://img.shields.io/badge/.NET_Core-512BD4?style=flat&logo=dotnet&logoColor=white)
-  ![.NET Framework](https://img.shields.io/badge/.NET_Framework-512BD4?style=flat&logo=windows&logoColor=white)
-  
-  **Databases & ORMs** 
-  
-  ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat&logo=microsoft-sql-server&logoColor=white)
-  ![ASP.NET Identity](https://img.shields.io/badge/ASP.NET_Identity-512BD4?style=flat&logo=dotnet&logoColor=white)
-  ![Entity Framework](https://img.shields.io/badge/-Entity%20Framework-512BD4?style=flat&logo=.net&logoColor=white)
-  ![Dapper](https://img.shields.io/badge/Dapper-512BD4?style=flat&logo=dotnet&logoColor=white)
-  ![ADO.NET](https://img.shields.io/badge/-ADO.NET-512BD4?style=flat&logo=.net&logoColor=white)
-  ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat&logo=redis&logoColor=white)
-  ![MongoDB](https://img.shields.io/badge/MongoDB-DC382D?style=flat&logo=MongoDB&logoColor=white)
+#### 📺 [Mohayaa](https://mohayaa.com)
 
-  **🧑‍💻 Programming Paradigms & Principles**
-  
-  ![Onion Architecture](https://img.shields.io/badge/Onion_Architecture-6A1B9A?style=flat&logo=architecture&logoColor=white)
-  ![3-Tier Architecture](https://img.shields.io/badge/3--Tier_Architecture-1565C0?style=flat&logo=layers&logoColor=white)
-  
-  **Tools & Platforms** 
-  
-  ![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-  ![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
+A social video-sharing platform where users can explore categorized content, create playlists, and interact with other users.
 
+- Contributed to the **Backend Development (.NET)**.
+- Worked on social features, including friendships, followers, real-time notifications, content moderation, and reporting.
 
+**Status:** Developed as part of a collaborative team project.
 
+#### 🩺 [Liver Guardian](https://liver-guardian.vercel.app/)
 
+An AI-powered healthcare platform designed to support liver cancer detection using CT and MRI scans.
+
+- Responsible for the **Backend Development**.
+- Working on API development and integration with AI-powered scan analysis workflows.
+- Using backend services to manage scan processing, results, and application workflows.
+
+**Status:** Currently in development.
+
+#### 🛒 [ECommerceCore](https://ecommercecore.runasp.net/swagger/index.html)
+
+A backend-focused e-commerce application built with **ASP.NET Core 9**, SQL Server, and Entity Framework Core.
+
+- Implemented Clean Architecture principles and feature-oriented application design.
+- Applied CQRS, MediatR, Repository, Unit of Work, and Specification Patterns.
+- Integrated Redis caching, HybridCache, and basket management.
+- Implemented authentication, JWT, refresh tokens, and email verification workflows.
+- Integrated Stripe payment processing and centralized logging with Serilog.
+- Focused on database indexing, query optimization, validation, and consistent error handling.
+
+**Status:** Main development phase recently completed.
+
+---
+
+### 🚀 Tech Stack
+
+**💻 Languages & Backend**
+```text
+C# | .NET | ASP.NET Core Web API | LINQ
+```
+
+**🗄️ Databases & Data Access**
+```text
+SQL Server | PostgreSQL | Entity Framework Core | Dapper
+```
+
+**🏗️ Architecture & Design**
+```text
+Clean Architecture | Onion Architecture | N-Tier Architecture
+Vertical Slice Architecture | SOLID | Design Patterns
+```
+
+**⚙️ Backend Patterns & Libraries**
+```text
+Rich Domain Models | CQRS | MediatR | Repository Pattern | Unit of Work
+Specification Pattern | Result Pattern | FluentValidation
+Dependency Injection | Mapster
+```
+
+**🚀 Caching & Performance**
+```text
+Redis | HybridCache | Output Caching
+Database Indexing | Query Optimization | Rate Limiting
+```
+
+**🔐 Authentication & Security**
+```text
+ASP.NET Core Identity | JWT | Refresh Tokens | CORS
+OAuth 2.0 | Email Verification | IP Security | Encrypted Configurations Provider
+```
+
+**🔌 Integrations & Real-Time**
+```text
+REST APIs | SignalR | Stripe | Cloudinary
+MailKit | MimeKit 
+```
+
+**🧪 Testing**
+```text
+Unit Testing | Integration Testing | xUnit | Mocking
+```
+
+**🧰 Tools & DevOps**
+```text
+Git | GitHub | Postman | Docker | Docker Compose
+GitHub Actions | Serilog
+```
+
+---
+
+### 📫 Connect With Me
+
+- **Email:** [mohamedanwer.dev@gmail.com](mailto:mohamedanwer.dev@gmail.com)
+- **LinkedIn:** [linkedin.com/in/anwer-dev](https://www.linkedin.com/in/anwer-dev/)
+- **Phone:** 01095181541
+
+---
+
+*Always learning, building, and improving as a software engineer.*
