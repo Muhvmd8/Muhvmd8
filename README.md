@@ -60,6 +60,13 @@ A backend-focused e-commerce application built with **ASP.NET Core 9**, SQL Serv
 
 ### 🚀 Tech Stack
 
+**🛡️ IAM / IGA & Identity Platforms**
+```text
+One Identity Manager | Identity Governance & Administration (IGA) | Identity & Access Management (IAM)
+RBAC (Role-Based Access Control) | Access Provisioning & Deprovisioning | Identity Lifecycle Management
+Access Certifications & Reviews | Segregation of Duties (SoD) | Entitlement Management | Audit & Compliance
+```
+
 **💻 Languages & Backend**
 ```text
 C# | .NET | ASP.NET Core Web API | LINQ
