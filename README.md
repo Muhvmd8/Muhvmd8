@@ -4,7 +4,7 @@
 </p>
 
 <p align="center">
-  <b>Backend .NET Developer | Graduated from Modern Academy</b><br/>
+  <b>Security Solutions IAM / IGA Engineer | Backend .NET Developer</b><br/>
   <a href="mailto:mohamedanwer.dev@gmail.com">📧 mohamedanwer.dev@gmail.com</a> •
   <a href="https://www.linkedin.com/in/anwer-dev/" target="_blank">LinkedIn</a>
 </p>
@@ -13,11 +13,12 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 I'm a **Computer Science Graduate** from **Modern Academy**.
-- 💻 I specialize in **.NET Backend Development**.
+- 🔐 Currently working as a **Security Solutions IAM / IGA Engineer**, focusing on Identity & Access Management and Identity Governance & Administration.
+- 💻 Background in **.NET Backend Development**, with a strong foundation in building scalable and secure systems.
+- 🎓 **Computer Science Graduate** from **Modern Academy**.
 - 🚀 Worked on my graduation project **Liver Guardian**, an AI-powered healthcare platform for liver cancer detection.
 - 🌱 Currently improving my knowledge of **Clean Architecture**, **Microservices**, and **Clean Code Practices**.
-- 🧠 Passionate about solving real-world problems with technology.
+- 🧠 Passionate about solving real-world problems with secure and efficient technology.
 
 ---
 
